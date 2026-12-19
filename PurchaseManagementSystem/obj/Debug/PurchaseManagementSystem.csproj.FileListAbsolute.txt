@@ -1,0 +1,32 @@
+C:\Users\jelli\Downloads\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\bin\Debug\waken-bacon-logo.png
+C:\Users\jelli\Downloads\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\bin\Debug\PurchaseManagementSystem.exe
+C:\Users\jelli\Downloads\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\bin\Debug\PurchaseManagementSystem.pdb
+C:\Users\jelli\Downloads\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.csproj.AssemblyReference.cache
+C:\Users\jelli\Downloads\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\jelli\Downloads\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.exe
+C:\Users\jelli\Downloads\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.pdb
+C:\Users\jelli\Downloads\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.FrmMain.resources
+C:\Users\jelli\Downloads\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.csproj.GenerateResource.cache
+C:\Users\jelli\Downloads\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.Properties.Resources.resources
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\bin\Debug\waken-bacon-logo.png
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\bin\Debug\PurchaseManagementSystem.exe
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\bin\Debug\PurchaseManagementSystem.pdb
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.csproj.AssemblyReference.cache
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.FrmLogin.resources
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.FrmMain.resources
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.Properties.Resources.resources
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.csproj.GenerateResource.cache
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.exe
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\WakenBacon_ManualDesigner\obj\Debug\PurchaseManagementSystem.pdb
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\PurchaseManagementSystem\bin\Debug\waken-bacon-logo.png
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\PurchaseManagementSystem\bin\Debug\PurchaseManagementSystem.exe
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\PurchaseManagementSystem\bin\Debug\PurchaseManagementSystem.pdb
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\PurchaseManagementSystem\obj\Debug\PurchaseManagementSystem.csproj.AssemblyReference.cache
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\PurchaseManagementSystem\obj\Debug\PurchaseManagementSystem.FrmLogin.resources
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\PurchaseManagementSystem\obj\Debug\PurchaseManagementSystem.FrmMain.resources
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\PurchaseManagementSystem\obj\Debug\PurchaseManagementSystem.Properties.Resources.resources
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\PurchaseManagementSystem\obj\Debug\PurchaseManagementSystem.csproj.GenerateResource.cache
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\PurchaseManagementSystem\obj\Debug\PurchaseManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\PurchaseManagementSystem\obj\Debug\PurchaseManagementSystem.exe
+C:\Users\jelli\Downloads\my downloads\Resume\WakenBacon_Database_Fixed\PurchaseManagementSystem\obj\Debug\PurchaseManagementSystem.pdb
